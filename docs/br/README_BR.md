@@ -17,7 +17,7 @@ Primeira vez usando o Node.js? Você pode querer começar com o tutorial [tutori
 
 ## Recursos
 
- * Suporta Minecraft 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14, 1.15, 1.16, 1.17, 1.18, 1.19 e 1.20.
+ * Suporta Minecraft 1.8 a 1.21.10 (1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14, 1.15, 1.16, 1.17, 1.18, 1.19, 1.20, 1.21, 1.21.10).
  * Conhecimento e rastreamento de entidades.
  * Conhecimento de blocos. Você pode consultar o mundo ao seu redor em milissegundos para encontrar qualquer bloco.
  * Física e movimento - lida com todas as caixas delimitadoras.
